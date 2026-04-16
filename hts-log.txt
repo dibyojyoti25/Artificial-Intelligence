@@ -1,0 +1,46 @@
+HTTrack3.49-2+htsswf+htsjava launched on Sat, 11 Apr 2026 00:08:44 at https://etorisoft.com/html/ai/actova-html/index.html +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://etorisoft.com/html/ai/actova-html/index.html -O1 "C:\My Web Sites\Artificial Intelligence" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+00:09:53	Warning: 	Retry after error -4 (No data (connection closed)) at link https://etorisoft.com/html/ai/actova-html/assets/css/actova-cursor.css (from https://etorisoft.com/html/ai/actova-html/index.html)
+00:09:53	Warning: 	Retry after error -4 (No data (connection closed)) at link https://etorisoft.com/html/ai/actova-html/assets/css/spacing.css (from https://etorisoft.com/html/ai/actova-html/index.html)
+00:09:53	Warning: 	Retry after error -4 (No data (connection closed)) at link https://etorisoft.com/html/ai/actova-html/assets/css/main-style.css (from https://etorisoft.com/html/ai/actova-html/index.html)
+00:10:26	Warning: 	Retry after error -4 (No data (connection closed)) at link https://etorisoft.com/html/ai/actova-html/index-4.html (from https://etorisoft.com/html/ai/actova-html/index.html)
+00:16:16	Warning: 	Retry after error -4 (No data (connection closed)) at link https://etorisoft.com/html/ai/actova-html/assets/imgs/team/team-member-4.png (from https://etorisoft.com/html/ai/actova-html/index.html)
+00:16:17	Warning: 	Retry after error -4 (No data (connection closed)) at link https://etorisoft.com/html/ai/actova-html/assets/imgs/testimonial/author.png (from https://etorisoft.com/html/ai/actova-html/index.html)
+00:16:18	Warning: 	Retry after error -4 (No data (connection closed)) at link https://etorisoft.com/html/ai/actova-html/assets/imgs/blog/blog-2.jpg (from https://etorisoft.com/html/ai/actova-html/index.html)
+00:16:18	Warning: 	Retry after error -4 (No data (connection closed)) at link https://etorisoft.com/html/ai/actova-html/assets/imgs/blog/blog-3.jpg (from https://etorisoft.com/html/ai/actova-html/index.html)
+00:16:19	Error: 	"Not Found" (404) at link https://etorisoft.com/html/ai/actova-html/assets/fonts/fa-brands-400.woff (from https://etorisoft.com/html/ai/actova-html/assets/css/all.min.css)
+00:16:19	Error: 	"Not Found" (404) at link https://etorisoft.com/html/ai/actova-html/assets/fonts/fa-brands-400.ttf (from https://etorisoft.com/html/ai/actova-html/assets/css/all.min.css)
+00:16:19	Error: 	"Not Found" (404) at link https://etorisoft.com/html/ai/actova-html/assets/fonts/fa-brands-400.svg (from https://etorisoft.com/html/ai/actova-html/assets/css/all.min.css)
+00:16:19	Error: 	"Not Found" (404) at link https://etorisoft.com/html/ai/actova-html/assets/fonts/fa-duotone-900.eot (from https://etorisoft.com/html/ai/actova-html/assets/css/all.min.css)
+00:16:19	Error: 	"Not Found" (404) at link https://etorisoft.com/html/ai/actova-html/assets/fonts/fa-duotone-900.eot? (from https://etorisoft.com/html/ai/actova-html/assets/css/all.min.css)
+00:16:19	Error: 	"Not Found" (404) at link https://etorisoft.com/html/ai/actova-html/assets/fonts/fa-duotone-900.woff (from https://etorisoft.com/html/ai/actova-html/assets/css/all.min.css)
+00:16:19	Error: 	"Not Found" (404) at link https://etorisoft.com/html/ai/actova-html/assets/fonts/fa-duotone-900.svg (from https://etorisoft.com/html/ai/actova-html/assets/css/all.min.css)
+00:16:19	Error: 	"Not Found" (404) at link https://etorisoft.com/html/ai/actova-html/assets/fonts/fa-light-300.woff (from https://etorisoft.com/html/ai/actova-html/assets/css/all.min.css)
+00:16:19	Error: 	"Not Found" (404) at link https://etorisoft.com/html/ai/actova-html/assets/fonts/fa-light-300.ttf (from https://etorisoft.com/html/ai/actova-html/assets/css/all.min.css)
+00:16:19	Error: 	"Not Found" (404) at link https://etorisoft.com/html/ai/actova-html/assets/fonts/fa-light-300.svg (from https://etorisoft.com/html/ai/actova-html/assets/css/all.min.css)
+00:16:19	Error: 	"Not Found" (404) at link https://etorisoft.com/html/ai/actova-html/assets/fonts/fa-regular-400.woff (from https://etorisoft.com/html/ai/actova-html/assets/css/all.min.css)
+00:16:19	Error: 	"Not Found" (404) at link https://etorisoft.com/html/ai/actova-html/assets/fonts/fa-regular-400.ttf (from https://etorisoft.com/html/ai/actova-html/assets/css/all.min.css)
+00:16:19	Error: 	"Not Found" (404) at link https://etorisoft.com/html/ai/actova-html/assets/fonts/fa-regular-400.svg (from https://etorisoft.com/html/ai/actova-html/assets/css/all.min.css)
+00:16:19	Error: 	"Not Found" (404) at link https://etorisoft.com/html/ai/actova-html/assets/fonts/fa-solid-900.woff (from https://etorisoft.com/html/ai/actova-html/assets/css/all.min.css)
+00:16:19	Error: 	"Not Found" (404) at link https://etorisoft.com/html/ai/actova-html/assets/fonts/fa-solid-900.ttf (from https://etorisoft.com/html/ai/actova-html/assets/css/all.min.css)
+00:16:19	Error: 	"Not Found" (404) at link https://etorisoft.com/html/ai/actova-html/assets/fonts/fa-solid-900.svg (from https://etorisoft.com/html/ai/actova-html/assets/css/all.min.css)
+00:16:26	Warning: 	Retry after error -4 (No data (connection closed)) at link https://etorisoft.com/html/ai/actova-html/assets/imgs/capability/shape-3.png (from https://etorisoft.com/html/ai/actova-html/index-3.html)
+00:16:26	Warning: 	Retry after error -4 (No data (connection closed)) at link https://etorisoft.com/html/ai/actova-html/assets/imgs/capability/icon-12.png (from https://etorisoft.com/html/ai/actova-html/index-3.html)
+00:16:27	Warning: 	Retry after error -4 (No data (connection closed)) at link https://etorisoft.com/html/ai/actova-html/assets/imgs/project/project-11.jpg (from https://etorisoft.com/html/ai/actova-html/index-3.html)
+00:16:38	Warning: 	Retry after error -4 (Connect Error) at link https://etorisoft.com/html/ai/actova-html/assets/imgs/home-6/speaker-3.png (from https://etorisoft.com/html/ai/actova-html/index-6.html)
+00:16:39	Warning: 	Retry after error -4 (Connect Error) at link https://etorisoft.com/html/ai/actova-html/assets/imgs/home-6/speaker-7.png (from https://etorisoft.com/html/ai/actova-html/index-6.html)
+00:16:39	Warning: 	Retry after error -4 (Connect Error) at link https://etorisoft.com/html/ai/actova-html/assets/imgs/home-6/speaker-8.png (from https://etorisoft.com/html/ai/actova-html/index-6.html)
+00:16:40	Warning: 	Retry after error -4 (Connect Error) at link https://etorisoft.com/html/ai/actova-html/assets/video/gallery.mp4 (from https://etorisoft.com/html/ai/actova-html/index-6.html)
+00:16:41	Warning: 	Retry after error -4 (Connect Error) at link https://etorisoft.com/html/ai/actova-html/assets/imgs/home-6/conf-2.jpg (from https://etorisoft.com/html/ai/actova-html/index-6.html)
+00:16:41	Warning: 	Retry after error -4 (Connect Error) at link https://etorisoft.com/html/ai/actova-html/assets/imgs/home-6/sponser-2.png (from https://etorisoft.com/html/ai/actova-html/index-6.html)
+00:16:42	Warning: 	Retry after error -5 (error:00000005:lib(0):func(0):DH lib) at link https://etorisoft.com/html/ai/actova-html/assets/imgs/home-6/map-img.png (from https://etorisoft.com/html/ai/actova-html/index-6.html)
+00:16:42	Warning: 	Retry after error -5 (error:00000005:lib(0):func(0):DH lib) at link https://etorisoft.com/html/ai/actova-html/assets/imgs/home-6/logo.png (from https://etorisoft.com/html/ai/actova-html/index-6.html)
+
+HTTrack Website Copier/3.49-2 mirror complete in 8 minutes 3 seconds : 366 links scanned, 330 files written (83574895 bytes overall) [79478088 bytes received at 164550 bytes/sec], 6683655 bytes transferred using HTTP compression in 61 files, ratio 36%, 6.5 requests per connection
+(16 errors, 19 warnings, 0 messages)
